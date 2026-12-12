@@ -1,0 +1,46 @@
+objects=1 replayed=942 theorems=561
+skipped implementations=43
+no logical dependencies on skipped implementations
+reachable axiom propext
+reachable axiom Classical.choice
+reachable axiom Quot.sound
+checked root Langford.deterministic_impossible
+checked root Langford.operational_impossible
+checked root Langford.grid_impossible
+checked root Langford.matrix_bound
+checked root Langford.scalar_machine_impossible
+checked root Langford.operational_bound
+checked root Langford.operational_counterexample
+checked root Langford.operational_pooled_impossible
+checked root Langford.grid_scalar_impossible
+checked root Langford.operational_scalar_impossible
+checked root Langford.Record.pooledBinaryRisk_eq
+checked root Langford.Record.binaryRisk_expectedLoss
+checked root Langford.StateOracle.run_after_return
+checked root Langford.focused_bound
+checked root Langford.diagonal_masking
+checked root Langford.joint_bound
+checked root Langford.shared_bound
+checked root Langford.shared_scalar_exclusion
+checked root Langford.shared_impossible
+checked root Langford.Trainer.repeat_runs
+checked root Langford.GridOracle.repeated_records
+checked root Langford.shared_counterexample
+checked root Langford.strict_coupling_cases
+checked root Langford.Record.pooled_occurrences
+checked root Langford.Record.mean_optimal
+checked root Langford.bit_length_bound
+checked root Langford.shared_rate
+checked root Langford.Timing.runs
+checked root Langford.Timing.initial_bound
+checked root Langford.Timing.occurrence_bound
+checked root Langford.select_paths_switch
+checked root Langford.joint_replay
+checked root Langford.private_extract
+checked root Langford.private_scalar_impossible
+checked root Langford.shared_above_cutoff
+from zero imports: kernel calls=8543 constants=9240
+checked axiom type Quot.sound
+checked axiom type Classical.choice
+checked axiom type propext
+PASS
